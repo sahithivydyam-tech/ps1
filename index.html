@@ -5,181 +5,269 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>Online Course Registration</title>
+
+    <title>DailyCart | Electronics Store</title>
+
+    <!-- Google Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;500;600;700;800&family=Open+Sans:wght@400;500;600;700&display=swap"
+          rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
 </head>
 
 <body>
 
-    <!-- Header -->
-    <header>
-        <h1>Code Academy</h1>
-        <p>Learn Today, Build Tomorrow!</p>
+    <!-- Navigation Bar -->
+    <header class="top-bar">
+
+        <nav class="navigation">
+
+            <a href="#home" class="brand">DailyCart<span>.</span></a>
+
+            <input type="checkbox" id="menu">
+
+            <label for="menu" class="menu-icon">☰</label>
+
+            <ul class="menu-links">
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Shop</a></li>
+                <li><a href="#about">Our Story</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+
+        </nav>
+
     </header>
 
-    <hr>
 
-    <!-- Main Content -->
     <main>
 
-        <h2>Student Registration Form</h2>
+        <!-- Welcome Section -->
+        <section class="welcome" id="home">
 
-        <form action="#" method="post">
+            <div class="welcome-text">
 
-            <!-- Personal Information -->
-            <fieldset>
-                <legend>Personal Information</legend>
+                <p class="small-heading">TECH MADE SIMPLE</p>
 
-                <label for="name">Full Name:</label>
-                <input type="text" id="name" name="fullname"
-                       placeholder="Enter your full name"
-                       minlength="3" required>
-                <br><br>
+                <h1>Find something<br>you'll love.</h1>
 
-                <label for="email">Email:</label>
-                <input type="email" id="email" name="email"
-                       placeholder="Enter your email"
-                       required>
-                <br><br>
+                <p>
+                    From everyday essentials to the latest gadgets,
+                    find the right technology for your daily life.
+                </p>
 
-                <label for="password">Password:</label>
-                <input type="password" id="password" name="password"
-                       placeholder="Enter password"
-                       minlength="8" required>
-                <br><br>
+                <a href="#products" class="shop-button">
+                    Browse Products
+                </a>
 
-                <label for="phone">Phone Number:</label>
-                <input type="tel" id="phone" name="phone"
-                       placeholder="Enter 10 digit number"
-                       pattern="[0-9]{10}"
-                       title="Enter exactly 10 digits">
-                <br><br>
+            </div>
 
-                <label for="dob">Date of Birth:</label>
-                <input type="date" id="dob" name="dob">
-                <br><br>
+        </section>
 
-                <p>Gender:</p>
 
-                <input type="radio" id="male" name="gender" value="Male">
-                <label for="male">Male</label>
+        <!-- Product Section -->
+        <section class="shop-section" id="products">
 
-                <input type="radio" id="female" name="gender" value="Female">
-                <label for="female">Female</label>
+            <header class="section-heading">
+                <p>OUR COLLECTION</p>
+                <h2>Things worth checking out</h2>
+                <p>Take a look at some of our popular picks.</p>
+            </header>
 
-                <input type="radio" id="other" name="gender" value="Other">
-                <label for="other">Other</label>
 
-            </fieldset>
+            <div class="products">
 
-            <br>
+                <article class="item">
 
-            <!-- Course Information -->
-            <fieldset>
-                <legend>Course Information</legend>
+                    <img src="https://images.unsplash.com/photo-1496181133206-80ce9b88a853"
+                         alt="Laptop computer">
 
-                <label for="country">Country:</label>
-                <select id="country" name="country">
-                    <option value="">Select Country</option>
-                    <option value="India">India</option>
-                    <option value="USA">USA</option>
-                    <option value="UK">UK</option>
-                    <option value="Canada">Canada</option>
-                    <option value="Australia">Australia</option>
-                </select>
+                    <div class="item-info">
+                        <h3>Everyday Laptop</h3>
+                        <p class="description">
+                            A reliable companion for classes,
+                            projects and everyday work.
+                        </p>
+                        <p class="cost">₹54,999</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
 
-                <br><br>
+                </article>
 
-                <p>Courses of Interest:</p>
 
-                <input type="checkbox" id="web" name="courses" value="Web Development">
-                <label for="web">Web Development</label>
-                <br>
+                <article class="item">
 
-                <input type="checkbox" id="ds" name="courses" value="Data Science">
-                <label for="ds">Data Science</label>
-                <br>
+                    <img src="https://images.unsplash.com/photo-1505740420928-5e560c06d30e"
+                         alt="Wireless headphones">
 
-                <input type="checkbox" id="ai" name="courses" value="AI/ML">
-                <label for="ai">AI/ML</label>
-                <br>
+                    <div class="item-info">
+                        <h3>Wireless Headphones</h3>
+                        <p class="description">
+                            Listen to your favourite songs
+                            without getting tangled in wires.
+                        </p>
+                        <p class="cost">₹1,999</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
 
-                <input type="checkbox" id="devops" name="courses" value="DevOps">
-                <label for="devops">DevOps</label>
+                </article>
 
-                <br><br>
 
-                <label for="batch">Preferred Batch Timing:</label>
-                <select id="batch" name="batch">
-                    <option value="">Select Timing</option>
-                    <option value="Morning">Morning</option>
-                    <option value="Afternoon">Afternoon</option>
-                    <option value="Evening">Evening</option>
-                </select>
+                <article class="item">
 
-            </fieldset>
+                    <img src="https://images.unsplash.com/photo-1511707171634-5f897ff02aa9"
+                         alt="Smartphone">
 
-            <br>
+                    <div class="item-info">
+                        <h3>Smartphone</h3>
+                        <p class="description">
+                            Stay connected and capture
+                            your everyday moments.
+                        </p>
+                        <p class="cost">₹19,999</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
 
-            <!-- Additional Information -->
-            <fieldset>
-                <legend>Additional Information</legend>
+                </article>
 
-                <label for="sop">Statement of Purpose:</label>
-                <br>
 
-                <textarea id="sop" name="sop"
-                          rows="5" cols="40"
-                          maxlength="300"
-                          placeholder="Tell us why you want to join this academy"></textarea>
+                <article class="item">
 
-                <br><br>
+                    <img src="https://images.unsplash.com/photo-1523275335684-37898b6baf30"
+                         alt="Wrist watch">
 
-                <label for="city">City:</label>
-                <input type="text" id="city" name="city"
-                       placeholder="Enter your city"
-                       list="cities">
+                    <div class="item-info">
+                        <h3>Smart Watch</h3>
+                        <p class="description">
+                            Keep track of your day
+                            with useful features on your wrist.
+                        </p>
+                        <p class="cost">₹3,499</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
 
-                <datalist id="cities">
-                    <option value="Hyderabad">
-                    <option value="Bangalore">
-                    <option value="Chennai">
-                    <option value="Mumbai">
-                    <option value="Delhi">
-                </datalist>
+                </article>
 
-            </fieldset>
 
-            <br>
+                <article class="item">
 
-            <!-- Terms and Conditions -->
-            <fieldset>
-                <legend>Terms and Conditions</legend>
+                    <img src="https://images.unsplash.com/photo-1516035069371-29a1b244cc32"
+                         alt="Digital camera">
 
-                <input type="checkbox" id="terms" name="terms" required>
-                <label for="terms">
-                    I agree to the terms and conditions.
-                </label>
+                    <div class="item-info">
+                        <h3>Digital Camera</h3>
+                        <p class="description">
+                            Save your special moments
+                            with clear photos and videos.
+                        </p>
+                        <p class="cost">₹29,999</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
 
-            </fieldset>
+                </article>
 
-            <br>
 
-            <!-- Buttons -->
-            <button type="submit">Submit</button>
-            <button type="reset">Reset</button>
+                <article class="item">
 
-        </form>
+                    <img src="https://images.unsplash.com/photo-1608043152269-423dbba4e7e1"
+                         alt="Bluetooth speaker">
+
+                    <div class="item-info">
+                        <h3>Bluetooth Speaker</h3>
+                        <p class="description">
+                            Bring your music along
+                            wherever you go.
+                        </p>
+                        <p class="cost">₹1,499</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </article>
+
+
+                <article class="item">
+
+                    <img src="https://images.unsplash.com/photo-1587829741301-dc798b83add3"
+                         alt="Computer keyboard">
+
+                    <div class="item-info">
+                        <h3>Gaming Keyboard</h3>
+                        <p class="description">
+                            A comfortable keyboard
+                            for work and gaming.
+                        </p>
+                        <p class="cost">₹2,299</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </article>
+
+
+                <article class="item">
+
+                    <img src="https://images.unsplash.com/photo-1527814050087-3793815479db"
+                         alt="Computer mouse">
+
+                    <div class="item-info">
+                        <h3>Wireless Mouse</h3>
+                        <p class="description">
+                            Simple, compact and easy
+                            to use every day.
+                        </p>
+                        <p class="cost">₹699</p>
+                        <button type="button">Add to Cart</button>
+                    </div>
+
+                </article>
+
+            </div>
+
+        </section>
 
     </main>
 
-    <hr>
 
     <!-- Footer -->
-    <footer>
-        <p>Contact Us: contact@codeacademy.com</p>
-        <p>Phone: +91 9876543210</p>
-        <p>&copy; 2026 Code Academy. All Rights Reserved.</p>
+    <footer class="bottom-section">
+
+        <section id="about">
+            <h3>About DailyCart</h3>
+            <p>
+                We believe buying useful gadgets
+                should be simple and convenient.
+                Explore our collection and find
+                something that suits your needs.
+            </p>
+        </section>
+
+
+        <section>
+            <h3>Explore</h3>
+            <ul>
+                <li><a href="#home">Home</a></li>
+                <li><a href="#products">Our Products</a></li>
+                <li><a href="#about">About Us</a></li>
+                <li><a href="#contact">Contact</a></li>
+            </ul>
+        </section>
+
+
+        <section id="contact">
+            <h3>Get in Touch</h3>
+            <p>Email: hello@dailycart.com</p>
+            <p>Phone: +91 9876543210</p>
+            <p>India</p>
+        </section>
+
     </footer>
+
+
+    <p class="end-note">
+        &copy; 2026 DailyCart. Made for everyday shopping.
+    </p>
 
 </body>
 </html>
