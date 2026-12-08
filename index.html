@@ -1,0 +1,183 @@
+
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NextStep Academy Registration</title>
+</head>
+
+<body>
+
+    <header>
+        <h1>NextStep Coding Academy</h1>
+        <p>Start Learning. Start Building.</p>
+        <p>Registration is now open for our upcoming courses!</p>
+    </header>
+
+    <hr>
+
+    <main>
+
+        <h2>Course Registration</h2>
+        <p>Please fill in the following details to register for a course.</p>
+
+        <form action="#" method="post">
+
+            <fieldset>
+                <legend>Personal Details</legend>
+
+                <label for="fullname">Name:</label><br>
+                <input type="text" id="fullname" name="fullname"
+                    placeholder="Your full name"
+                    minlength="3" required>
+                <br><br>
+
+                <label for="email">Email Address:</label><br>
+                <input type="email" id="email" name="email"
+                    placeholder="example@gmail.com" required>
+                <br><br>
+
+                <label for="password">Create Password:</label><br>
+                <input type="password" id="password" name="password"
+                    placeholder="Minimum 8 characters"
+                    minlength="8" required>
+                <br><br>
+
+                <label for="phone">Mobile Number:</label><br>
+                <input type="tel" id="phone" name="phone"
+                    placeholder="10 digit mobile number"
+                    pattern="[0-9]{10}"
+                    title="Enter exactly 10 digits">
+                <br><br>
+
+                <label for="dob">Date of Birth:</label><br>
+                <input type="date" id="dob" name="dob">
+                <br><br>
+
+                <p>Select your gender:</p>
+
+                <input type="radio" id="male" name="gender" value="Male">
+                <label for="male">Male</label>
+
+                <input type="radio" id="female" name="gender" value="Female">
+                <label for="female">Female</label>
+
+                <input type="radio" id="other" name="gender" value="Other">
+                <label for="other">Other</label>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>Course Details</legend>
+
+                <label for="country">Country:</label><br>
+                <select id="country" name="country">
+                    <option value="">-- Select your country --</option>
+                    <option value="India">India</option>
+                    <option value="USA">USA</option>
+                    <option value="UK">UK</option>
+                    <option value="Canada">Canada</option>
+                    <option value="Australia">Australia</option>
+                </select>
+
+                <br><br>
+
+                <p>Which courses would you like to learn?</p>
+
+                <input type="checkbox" id="web" name="course" value="Web Development">
+                <label for="web">Web Development</label>
+                <br>
+
+                <input type="checkbox" id="data" name="course" value="Data Science">
+                <label for="data">Data Science</label>
+                <br>
+
+                <input type="checkbox" id="ai" name="course" value="AI/ML">
+                <label for="ai">AI/ML</label>
+                <br>
+
+                <input type="checkbox" id="devops" name="course" value="DevOps">
+                <label for="devops">DevOps</label>
+
+                <br><br>
+
+                <p>Preferred class timing:</p>
+
+                <input type="radio" id="morning" name="timing" value="Morning">
+                <label for="morning">Morning (9 AM - 12 PM)</label>
+                <br>
+
+                <input type="radio" id="afternoon" name="timing" value="Afternoon">
+                <label for="afternoon">Afternoon (1 PM - 4 PM)</label>
+                <br>
+
+                <input type="radio" id="evening" name="timing" value="Evening">
+                <label for="evening">Evening (5 PM - 8 PM)</label>
+
+            </fieldset>
+
+            <br>
+
+            <fieldset>
+                <legend>About You</legend>
+
+                <label for="sop">Why do you want to join our academy?</label>
+                <br>
+
+                <textarea id="sop" name="sop"
+                    rows="5" cols="40"
+                    maxlength="300"
+                    placeholder="Write a few lines about your interests..."></textarea>
+
+                <br><br>
+
+                <label for="city">Your City:</label><br>
+                <input type="text" id="city" name="city"
+                    placeholder="Enter your city"
+                    list="citylist">
+
+                <datalist id="citylist">
+                    <option value="Hyderabad">
+                    <option value="Bangalore">
+                    <option value="Chennai">
+                    <option value="Mumbai">
+                    <option value="Delhi">
+                    <option value="Kurnool">
+                </datalist>
+
+            </fieldset>
+
+            <br>
+
+            <input type="checkbox" id="terms" name="terms" required>
+            <label for="terms">
+                I have read and agree to the terms and conditions.
+            </label>
+
+            <br><br>
+
+            <button type="submit">Register Now</button>
+            <button type="reset">Clear Form</button>
+
+        </form>
+
+    </main>
+
+    <hr>
+
+    <footer>
+        <h3>Need Help?</h3>
+        <p>Email: nextstepacademy@example.com</p>
+        <p>Phone: +91 9876543210</p>
+        <p>Thank you for choosing NextStep Coding Academy!</p>
+        <p>&copy; 2026 NextStep Coding Academy</p>
+    </footer>
+
+</body>
+
+</html>
+
